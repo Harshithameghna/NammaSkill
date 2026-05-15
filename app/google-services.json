@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733871122722",
+    "project_id": "namma-skill-5575a",
+    "storage_bucket": "namma-skill-5575a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733871122722:android:27d3f919efe1144fa25d7b",
+        "android_client_info": {
+          "package_name": "com.harshitha.nammaskill"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpvO_mffBDJOsQKE7nhJEqQiCe3ZO1Yn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
